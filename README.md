@@ -34,4 +34,10 @@ Pandas – Data processing
 
 NumPy – Engineering calculations
 
+
+👨‍💻 Author
+
+Haripal Singh
+Electrical Design Engineer | Automation & Industrial Systems
+
 Excel / CSV integration
